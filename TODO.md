@@ -8,3 +8,4 @@
 ## Misc. Changes ##
 * Remove PINOT_TINY option/flag/code
 * Remove overlap-prevention code in winio.c? (or fix)
+* Way to delete entire word (forward and backward)
