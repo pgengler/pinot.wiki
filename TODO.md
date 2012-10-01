@@ -10,3 +10,4 @@
 * Remove justify/unjustify?
 * Remove overlap-prevention code in winio.c? (or fix)
 * Add "header" and "magic" coloring to pinotrc.pinotrc 
+* Show more helpful error messages for certain exit codes for executed commands (126="permission denied", 127="command not found", etc.)
