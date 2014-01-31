@@ -77,11 +77,11 @@
 | Meta-}     | Indent current line                                                           |
 | Meta-{     | Unindent current line                                                         |
 | Meta-\     | Go to first line of buffer                                                    |
-| Meta-|     | Go to first line of buffer                                                    |
+| Meta-&#124;     | Go to first line of buffer                                                    |
 | Meta-/     | Go to last line of buffer                                                     |
 | Meta-?     | Go to last line of buffer                                                     |
 | Meta-]     | If cursor is on a bracket character, find its matching open/close counterpart |
-| Meta-<     | Switch to preceding buffer                                                    |
+| Meta-&lt;     | Switch to preceding buffer                                                    |
 | Meta-,     | Switch to preceding buffer                                                    |
 | Meta->     | Switch to next buffer                                                         |
 | Meta-.     | Switch to next buffer                                                         |
