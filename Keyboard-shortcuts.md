@@ -9,7 +9,7 @@
 | Ctrl-G     | Show help                                                                     |
 | Ctrl-H     | Backspace (delete preceding character)                                        |
 | Ctrl-I     | Indent (same as hitting 'Tab')                                                |
-| Ctrl-J     | Justify text (if enabled)                                                     |
+| Ctrl-J     | Justify current line (if enabled)                                             |
 | Ctrl-K     | Cut current line (see Ctrl-U)                                                 |
 | Ctrl-L     | Force repaint of screen                                                       |
 | Ctrl-M     | Insert newline (same as 'Enter'/'Return')                                     |
@@ -19,7 +19,7 @@
 | Ctrl-Q     | Noop (suppresses default XON)                                                 |
 | Ctrl-R     | Insert/open file                                                              |
 | Ctrl-S     | Noop (suppresses default XOFF)                                                |
-| Ctrl-T     | UNUSED                                                                        |
+| Ctrl-T     | Run spell checker (if enabled)                                                |
 | Ctrl-U     | Paste cut line (see Ctrl-K)                                                   |
 | Ctrl-V     | Page down                                                                     |
 | Ctrl-W     | Search                                                                        |
@@ -49,7 +49,7 @@
 | Meta-G     | Show "Go to line"                                                             |
 | Meta-H     | Toggle "smart home" feature                                                   |
 | Meta-I     | Toggle autoindent                                                             |
-| Meta-J     | UNUSED                                                                        |
+| Meta-J     | Justify all lines (if enabled)                                                |
 | Meta-K     | Toggle copy/cut behavior between full and partial lines)                      |
 | Meta-L     | Toggle wrapping of long lines                                                 |
 | Meta-M     | Toggle mouse support                                                          |
