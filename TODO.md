@@ -7,7 +7,9 @@
 
 ## Misc. Changes ##
 * Way to delete entire word (forward and backward)
+* Quick way to exit when multiple unchanged buffers are open
 
 ## Internal ##
 * Convert linked-list structs to use STL containers
 * Investigate whether `sc` and `shortcut` can be combined into a single type
+* Instead of a single global `sclist` with a flag for menus, maybe have one instance per menu 
