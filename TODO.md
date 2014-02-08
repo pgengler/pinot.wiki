@@ -12,4 +12,5 @@
 ## Internal ##
 * Convert linked-list structs to use STL containers
 * Investigate whether `sc` and `shortcut` can be combined into a single type
-* Instead of a single global `sclist` with a flag for menus, maybe have one instance per menu 
+* Instead of a single global `sclist` with a flag for menus, maybe have one instance per menu
+* Completely remove "justify" support (current disabled-by-default with configure flag to enable)
