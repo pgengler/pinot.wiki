@@ -3,6 +3,11 @@
 * Way to enable/change syntax highlighting for an open buffer?
 * Keyboard shortcut to comment/uncomment the current line (need to define 'comment' style, probably with syntax highlighting)
 * Keyboard shortcut to quickly exit when multiple buffers are open (closing all unchanged buffers)
+* Ability to override `tabstospaces` and `tabsize` options on a per-syntax basis (for example, use tabs for Makefiles but spaces for YAML, etc.)
 
 ## Misc. Changes ##
 * Way to delete entire word (forward and backward)
+
+## Internal ##
+* Convert linked-list structs to use STL containers
+* Investigate whether `sc` and `shortcut` can be combined into a single type
