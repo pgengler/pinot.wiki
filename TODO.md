@@ -14,3 +14,6 @@
 * Investigate whether `sc` and `shortcut` can be combined into a single type
 * Instead of a single global `sclist` with a flag for menus, maybe have one instance per menu
 * Completely remove "justify" support (current disabled-by-default with configure flag to enable)
+* Make pcreposix a hard dependency
+* Remove --disable-color and --disable-pinotrc configure options and associated conditional code
+* Remove --disable-help configure option and associated conditional code
