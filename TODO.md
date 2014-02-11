@@ -8,6 +8,7 @@
 ## Misc. Changes ##
 * Way to delete entire word (forward and backward)
 * Quick way to exit when multiple unchanged buffers are open
+* Add a pinotrc option for setting the color to use when displaying characters in "set whitespace" value when "whitespace display" is enabled
 
 ## Internal ##
 * Convert linked-list structs to use STL containers
